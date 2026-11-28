@@ -208,8 +208,8 @@
     "${renderer_num_workers}"
   ],
   "distributed": {
-    "master_addr": "192.168.68.109",
-    "master_port": "50000"
+    "master_addr": "10.0.1.71",
+    "master_port": "9999"
   },
   "deployment": {
     "launch_enabled": true,
